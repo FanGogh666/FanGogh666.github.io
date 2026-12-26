@@ -21,3 +21,16 @@
 #article-container pre {
   max-height: none !important;
 }
+
+@media screen and (min-width: 1200px) {
+  #page-header.full_page {
+    height: 600px;
+    min-height: 600px;
+  }
+  #page-header.full_page #site-info {
+    top: 46%;
+  }
+  #page-header.full_page #scroll-down {
+    bottom: 18px;
+  }
+}
