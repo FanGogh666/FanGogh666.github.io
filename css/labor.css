@@ -1,0 +1,23 @@
+
+#footer {
+  background: #123836 !important;
+}
+#article-container .table-wrap {
+  overflow: visible !important;
+}
+#article-container table {
+  display: table !important;
+  width: 100% !important;
+  table-layout: fixed;
+  font-size: 11px;
+}
+#article-container th,
+#article-container td {
+  padding: 6px 4px !important;
+  word-break: break-all;
+  overflow-wrap: anywhere;
+  white-space: normal !important;
+}
+#article-container pre {
+  max-height: none !important;
+}
